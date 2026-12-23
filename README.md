@@ -1,6 +1,6 @@
 # MindYours
 
-**MindYours** adalah aplikasi pendamping kesehatan mental (*mood journaling & emotion tracker*) berbasis **Python** dan **Kivy** yang dibuat sebagai **Projek Tugas Pemrograman Dasar 2025C**.
+**MindYours** merupakan aplikasi pendamping kesehatan mental (*mood journaling & emotion tracker*) berbasis **Python** dan **Kivy** yang dibuat sebagai **Projek Tugas Pemrograman Dasar 2025C**.
 
 Melalui tampilan antarmuka bertema karakter emosi (**Joy, Sadness, Anger, Anxiety, Fear, Disgust, Envy, Embarrassment, dan Ennui**), pengguna diajak untuk lebih sadar terhadap kondisi emosinya setiap hari lewat pencatatan jurnal pribadi, kutipan motivasi, pelacakan suasana hati bulanan, dan permainan ringan untuk melepas penat.
 

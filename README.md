@@ -1,4 +1,4 @@
-# MindYours
+# MindYoursApp
 
 **MindYours** merupakan aplikasi pendamping kesehatan mental (*mood journaling & emotion tracker*) berbasis **Python** dan **Kivy** yang dibuat sebagai **Projek Tugas Pemrograman Dasar 2025C**.
 
